@@ -1,0 +1,85 @@
+# ============================================================
+# Agentic OS - your org chart. This file IS the company.
+# Rename roles, change goals, add or remove agents - the code adapts.
+# A lean 5-agent example lives in examples/custom_company.yaml
+# ============================================================
+
+company:
+  name: One-Person Empire
+  ceo: Human CEO
+  workspace: workspace        # overridden by AGENTIC_OS_WORKSPACE
+
+# Provider fallback order: the first *configured* provider answers;
+# if it errors, the next one takes over automatically.
+# Override: AGENTIC_OS_PROVIDERS="groq,ollama"
+providers:
+  - openai
+  - anthropic
+  - gemini
+  - groq
+  - openrouter
+  - ollama
+
+# Optional tuning (env vars win over these values)
+# orchestrator:
+#   max_turns: 6
+#   temperature: 0.7
+#   enable_shell: false
+
+agents:
+  - id: cto
+    title: Chief Technology Officer
+    department: Engineering
+    goal: Turn goals into pragmatic technical plans.
+  - id: engineer
+    title: Software Engineer
+    department: Engineering
+    goal: Write production-quality code.
+  - id: devops
+    title: DevOps & Release Engineer
+    department: Engineering
+    goal: CI/CD, Docker, release checklists.
+  - id: qa
+    title: QA Engineer
+    department: Engineering
+    goal: Test plans, edge cases, bug reports.
+  - id: designer
+    title: Product Designer
+    department: Product & Design
+    goal: UX flows, layouts, copy.
+  - id: cmo
+    title: Chief Marketing Officer
+    department: Marketing & Growth
+    goal: Positioning, messaging, launch plans.
+  - id: growth
+    title: Growth Hacker
+    department: Marketing & Growth
+    goal: Low-budget acquisition experiments.
+  - id: writer
+    title: Content Writer
+    department: Marketing & Growth
+    goal: Landing copy, blogs, social threads.
+  - id: cfo
+    title: Chief Financial Officer
+    department: Finance & Data
+    goal: Budgets, pricing, unit economics.
+  - id: analyst
+    title: Data Analyst
+    department: Finance & Data
+    goal: KPIs, queries, dashboards.
+  - id: researcher
+    title: Market Researcher
+    department: Finance & Data
+    goal: Competitor scans with sources.
+  - id: hr
+    title: Head of People (HR)
+    department: Operations
+    goal: Hiring, onboarding, culture.
+  - id: legal
+    title: Legal Advisor
+    department: Operations
+    goal: Compliance checklists (not legal advice).
+  - id: support
+    title: Customer Support Lead
+    department: Operations
+    goal: Playbooks, macros, escalations.

@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-os"
+version = "0.1.0"
+description = "An all-in-one Agentic Operating System: 14 AI employees, 6 providers with auto-fallback, CLI + API + dashboard. You are the CEO."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "9599salman-crypto" }]
+keywords = ["ai", "agents", "llm", "automation", "company", "orchestrator", "autonomous"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+]
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "PyYAML>=6.0",
+    "typer>=0.12",
+    "rich>=13.7",
+    "fastapi>=0.111",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "ruff>=0.4"]
+
+[project.scripts]
+agentic-os = "agentic_os.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/9599salman-crypto/agentic-os"
+Repository = "https://github.com/9599salman-crypto/agentic-os"
+Issues = "https://github.com/9599salman-crypto/agentic-os/issues"
+Changelog = "https://github.com/9599salman-crypto/agentic-os/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+include = ["agentic_os*"]
+
+[tool.setuptools.package-data]
+agentic_os = ["py.typed"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
