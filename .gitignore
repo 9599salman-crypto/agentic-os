@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / dashboard
+dashboard/node_modules/
+dashboard/dist/
+
+# Environment & workspace (contains your keys and run state)
+.env
+.env.local
+workspace/
+
+# OS
+.DS_Store
+Thumbs.db
